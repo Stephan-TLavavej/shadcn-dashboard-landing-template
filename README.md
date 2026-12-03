@@ -151,3 +151,10 @@ Deployment questions → Discussions; Bugs → Issues
 ## 📄 License
 ![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 [Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
